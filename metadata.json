@@ -1,0 +1,5 @@
+{
+  "name": "Intelligent Device Instruction Orchestration Platform",
+  "description": "A smart platform for generating and managing motor control instructions for a 6-motor device using AI assistance.",
+  "requestFramePermissions": []
+}
